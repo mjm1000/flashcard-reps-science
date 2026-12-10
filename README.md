@@ -38,5 +38,5 @@ Whenever you run `DELETE`, `UPDATE`, or cleanup queries in the Supabase SQL Edit
 
 ```sql
 -- Example: inspect or clear progress for a single student only
-SELECT * FROM card_progress WHERE student_key = 'student_02';
--- DELETE FROM card_progress WHERE student_key = 'student_02';
+SELECT * FROM card_progress WHERE student_key = 'student_science_aw';
+-- DELETE FROM card_progress WHERE student_key = 'student_science_aw';
