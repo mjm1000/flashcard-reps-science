@@ -1,0 +1,194 @@
+[
+  {
+    "id": "atom_01",
+    "deck": "Unit 1: Atoms, Elements, and Compounds",
+    "front": "What is matter, and what are its two defining physical properties?",
+    "back": "Matter is anything that has mass (the amount of material in an object, often measured in grams) and volume (the amount of space it occupies, often measured in litres)."
+  },
+  {
+    "id": "atom_02",
+    "deck": "Unit 1: Atoms, Elements, and Compounds",
+    "front": "What is the difference between a physical property and a chemical property?",
+    "back": "A physical property can be observed or measured by examining a substance on its own (such as colour, state, or density), whereas a chemical property can only be detected by observing how a substance reacts with other substances (such as reactivity or combustibility)."
+  },
+  {
+    "id": "atom_03",
+    "deck": "Unit 1: Atoms, Elements, and Compounds",
+    "front": "How do qualitative physical properties differ from quantitative physical properties?",
+    "back": "Qualitative properties are described with words and senses without numbers (like state, colour, texture, or lustre), while quantitative properties are measured numerically (like density, melting point, boiling point, conductivity, solubility, and viscosity)."
+  },
+  {
+    "id": "atom_04",
+    "deck": "Unit 1: Atoms, Elements, and Compounds",
+    "front": "What is the difference between malleability and ductility?",
+    "back": "Malleability is the ability of a material to be hammered, bent, or beaten into thin sheets (like aluminum foil), whereas ductility is the ability to be pulled or stretched into thin wires (like copper electrical wire)."
+  },
+  {
+    "id": "atom_05",
+    "deck": "Unit 1: Atoms, Elements, and Compounds",
+    "front": "What is density, and what does it tell you about a material?",
+    "back": "Density is the ratio of a material's mass to its volume. A higher-density material feels heavier for the same size because more mass is packed into that volume."
+  },
+  {
+    "id": "atom_06",
+    "deck": "Unit 1: Atoms, Elements, and Compounds",
+    "front": "What are three key chemical properties used to describe matter?",
+    "back": "Reactivity (how readily a substance combines chemically with water, acid, or other substances), combustibility (how readily it burns in air or oxygen), and toxicity (the degree to which it reacts in the body to produce harmful substances)."
+  },
+  {
+    "id": "atom_07",
+    "deck": "Unit 1: Atoms, Elements, and Compounds",
+    "front": "How does a physical change differ from a chemical change?",
+    "back": "In a physical change (such as melting ice, crushing chalk, or dissolving sugar), no new substances are formed and the substance keeps its identity. In a chemical change (such as rusting, combustion, or cooking food), old bonds break and new bonds form to produce new substances with new properties."
+  },
+  {
+    "id": "atom_08",
+    "deck": "Unit 1: Atoms, Elements, and Compounds",
+    "front": "What is the purpose of WHMIS and hazard symbols in the science lab?",
+    "back": "WHMIS (Workplace Hazardous Materials Information System) and hazard symbols provide clear safety warnings so everyone handling hazardous substances knows the specific risks—such as whether a chemical is flammable, corrosive, poisonous, or dangerously reactive."
+  },
+  {
+    "id": "atom_09",
+    "deck": "Unit 1: Atoms, Elements, and Compounds",
+    "front": "What is an atom?",
+    "back": "An atom is the smallest particle of an element that still retains the properties of that element."
+  },
+  {
+    "id": "atom_10",
+    "deck": "Unit 1: Atoms, Elements, and Compounds",
+    "front": "How did John Dalton's billiard ball model describe atoms?",
+    "back": "Dalton proposed that all matter is made of tiny, indivisible spheres (like solid billiard balls). All atoms of the same element are identical to one another, while atoms of different elements differ and can combine to form compounds."
+  },
+  {
+    "id": "atom_11",
+    "deck": "Unit 1: Atoms, Elements, and Compounds",
+    "front": "What did J. J. Thomson discover, and what was his raisin bun model?",
+    "back": "Thomson discovered negatively charged particles called electrons, proving atoms are made of smaller subatomic particles. He pictured the atom as a positively charged sphere (the bun) with negatively charged electrons embedded throughout it (like raisins)."
+  },
+  {
+    "id": "atom_12",
+    "deck": "Unit 1: Atoms, Elements, and Compounds",
+    "front": "What did Ernest Rutherford discover in his gold foil experiment, and what analogy illustrates the atom's scale?",
+    "back": "Most alpha particles passed straight through the thin gold foil, while a few bounced back. Rutherford concluded that an atom is mostly empty space with a tiny, dense, positively charged centre called the nucleus—like a single baseball on a pitcher's mound compared to the size of the entire stadium."
+  },
+  {
+    "id": "atom_13",
+    "deck": "Unit 1: Atoms, Elements, and Compounds",
+    "front": "What did Niels Bohr add to our understanding of electrons in the atom?",
+    "back": "By studying light released by glowing gases like hydrogen, Bohr concluded that electrons do not orbit randomly; they occupy specific energy levels, or electron shells, surrounding the nucleus."
+  },
+  {
+    "id": "atom_14",
+    "deck": "Unit 1: Atoms, Elements, and Compounds",
+    "front": "What are the three subatomic particles, their electric charges, and where are they located?",
+    "back": "Protons (charge +1) and neutrons (charge 0, neutral) are located together in the dense central nucleus. Electrons (charge -1) occupy the surrounding energy levels and account for most of the atom's volume."
+  },
+  {
+    "id": "atom_15",
+    "deck": "Unit 1: Atoms, Elements, and Compounds",
+    "front": "How do the relative masses of protons, neutrons, and electrons compare?",
+    "back": "Protons (relative mass 1836) and neutrons (relative mass 1837) are nearly equal in mass and make up almost all of an atom's mass, while an electron (relative mass 1) is the least massive particle."
+  },
+  {
+    "id": "atom_16",
+    "deck": "Unit 1: Atoms, Elements, and Compounds",
+    "front": "What is the difference between atomic number and mass number, and how do you find the number of neutrons?",
+    "back": "Atomic number is the number of protons in an atom (which equals the number of electrons in a neutral atom). Mass number is the total number of protons and neutrons. You find neutrons by subtracting: number of neutrons = mass number - atomic number."
+  },
+  {
+    "id": "atom_17",
+    "deck": "Unit 1: Atoms, Elements, and Compounds",
+    "front": "What is an element, and how are chemical symbols written?",
+    "back": "An element is a pure substance made of only one kind of atom that cannot be broken down into simpler substances. Its international chemical symbol has one or two letters: the first letter is always capitalized, and any second letter is lowercase (for example, O for oxygen, Na for sodium)."
+  },
+  {
+    "id": "atom_18",
+    "deck": "Unit 1: Atoms, Elements, and Compounds",
+    "front": "How is the modern periodic table organized into periods and groups (families)?",
+    "back": "Elements are listed in order of increasing atomic number. Horizontal rows are called periods, and vertical columns are called groups or chemical families, which contain elements with similar physical and chemical properties."
+  },
+  {
+    "id": "atom_19",
+    "deck": "Unit 1: Atoms, Elements, and Compounds",
+    "front": "Where are metals, non-metals, and metalloids located on the periodic table, and how do their properties differ?",
+    "back": "Metals are on the left and centre (shiny, malleable, ductile, good conductors of heat and electricity). Non-metals are on the right plus hydrogen (dull, brittle solids or gases, poor conductors). Metalloids form a diagonal line near the right side and share properties of both."
+  },
+  {
+    "id": "atom_20",
+    "deck": "Unit 1: Atoms, Elements, and Compounds",
+    "front": "What are the key properties of the Alkali Metals (Group 1, excluding hydrogen)?",
+    "back": "Alkali metals (such as lithium, sodium, and potassium) are soft enough to cut with a knife, have low melting points, and are highly reactive with air and water because each atom has 1 valence electron in its outermost shell."
+  },
+  {
+    "id": "atom_21",
+    "deck": "Unit 1: Atoms, Elements, and Compounds",
+    "front": "What are the key properties of the Alkaline Earth Metals (Group 2)?",
+    "back": "Alkaline earth metals (such as beryllium, magnesium, and calcium) are reactive metals—though less reactive than alkali metals—and each atom has 2 valence electrons in its outermost shell."
+  },
+  {
+    "id": "atom_22",
+    "deck": "Unit 1: Atoms, Elements, and Compounds",
+    "front": "What are the key properties of the Halogens (Group 17)?",
+    "back": "Halogens (fluorine, chlorine, bromine, iodine, astatine) are highly reactive non-metals with 7 valence electrons. It is the only chemical family with all three states at room temperature: fluorine and chlorine are gases, bromine is a liquid, and iodine is a solid."
+  },
+  {
+    "id": "atom_23",
+    "deck": "Unit 1: Atoms, Elements, and Compounds",
+    "front": "Why are Noble Gases (Group 18) chemically stable and unreactive?",
+    "back": "Noble gases (helium, neon, argon, krypton, xenon, radon) have completely filled outermost valence electron shells—2 electrons for helium and 8 for the others—so they do not need to gain, lose, or share electrons."
+  },
+  {
+    "id": "atom_24",
+    "deck": "Unit 1: Atoms, Elements, and Compounds",
+    "front": "In a Bohr-Rutherford diagram, how many electrons can each of the first four electron shells hold?",
+    "back": "The first shell holds up to 2 electrons, the second shell holds up to 8 electrons, the third shell holds up to 8 electrons, and the fourth shell holds up to 18 electrons."
+  },
+  {
+    "id": "atom_25",
+    "deck": "Unit 1: Atoms, Elements, and Compounds",
+    "front": "Why does hydrogen have a unique position on the periodic table?",
+    "back": "Although hydrogen is a non-metal gas, it has 1 valence electron like the alkali metals (and needs 1 electron to fill its shell like the halogens), so it can react like a metal in some situations and like a non-metal in others."
+  },
+  {
+    "id": "atom_26",
+    "deck": "Unit 1: Atoms, Elements, and Compounds",
+    "front": "How do ionic compounds form, and what is a good physical analogy for their structure?",
+    "back": "Ionic compounds form when a metal atom transfers one or more electrons to a non-metal atom, creating positive and negative ions that attract each other. They form a solid crystal lattice—like alternating striped and solid-coloured billiard balls where opposites attract and likes repel."
+  },
+  {
+    "id": "atom_27",
+    "deck": "Unit 1: Atoms, Elements, and Compounds",
+    "front": "What are the typical properties of ionic compounds?",
+    "back": "Ionic compounds are solids at room temperature with high melting and boiling points. They do not conduct electricity as solids, but they do conduct electricity when melted or dissolved in water because their ions are free to move."
+  },
+  {
+    "id": "atom_28",
+    "deck": "Unit 1: Atoms, Elements, and Compounds",
+    "front": "How do covalent (molecular) compounds form, and what are their typical properties?",
+    "back": "Covalent compounds form between non-metal atoms that share pairs of electrons to create separate neutral molecules. They can be solids, liquids, or gases at room temperature and do not conduct electricity."
+  },
+  {
+    "id": "atom_29",
+    "deck": "Unit 1: Atoms, Elements, and Compounds",
+    "front": "What does a chemical formula tell you about a compound?",
+    "back": "A chemical formula uses element symbols and subscripts to show which elements are present and the exact ratio of atoms or ions in the compound (for example, H2O has 2 hydrogen atoms and 1 oxygen atom; CaCl2 has 1 calcium ion and 2 chloride ions)."
+  },
+  {
+    "id": "atom_30",
+    "deck": "Unit 1: Atoms, Elements, and Compounds",
+    "front": "What are the IUPAC rules for naming a simple binary ionic compound?",
+    "back": "Name the positive metal ion first without changing its name, then name the negative non-metal ion second by changing its ending to the suffix '-ide' (for example, NaCl is sodium chloride, and K2S is potassium sulphide)."
+  },
+  {
+    "id": "atom_31",
+    "deck": "Unit 1: Atoms, Elements, and Compounds",
+    "front": "What are the IUPAC rules for naming a simple covalent (molecular) compound?",
+    "back": "Name the first non-metal, name the second non-metal ending in '-ide', and add Greek prefixes (mono-, di-, tri-, tetra-, penta-, etc.) to show the number of each atom—omitting 'mono-' on the first atom (for example, CO2 is carbon dioxide, and SO3 is sulfur trioxide)."
+  },
+  {
+    "id": "atom_32",
+    "deck": "Unit 1: Atoms, Elements, and Compounds",
+    "front": "In a chemical reaction, what is the difference between reactants and products?",
+    "back": "Reactants are the starting materials that enter a chemical reaction, and products are the new substances produced by the chemical reaction."
+  }
+]
