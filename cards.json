@@ -1,194 +1,254 @@
 [
   {
+    "id": "whmis_01",
+    "deck": "Science 9 Unit 2 Chapter 1: Atoms, Safety, and Matter",
+    "front": "What is WHMIS, and why does it exist?",
+    "back": "WHMIS stands for Workplace Hazardous Materials Information System. It is a Canada-wide system designed to give employers and workers information about hazardous materials used in the workplace."
+  },
+  {
+    "id": "whmis_02",
+    "deck": "Science 9 Unit 2 Chapter 1: Atoms, Safety, and Matter",
+    "front": "What two things do we need to know to use chemicals safely?",
+    "back": "We need to be aware of their chemical properties and be aware of the necessary precautions to use when handling them."
+  },
+  {
+    "id": "whmis_03",
+    "deck": "Science 9 Unit 2 Chapter 1: Atoms, Safety, and Matter",
+    "front": "What are the three ways WHMIS provides information on hazardous materials?",
+    "back": "Information is provided through: 1. Labels on the container, 2. Material Safety Data Sheets (MSDS), and 3. Worker education programs."
+  },
+  {
+    "id": "whmis_04",
+    "deck": "Science 9 Unit 2 Chapter 1: Atoms, Safety, and Matter",
+    "front": "What six pieces of information are included on a WHMIS label for a controlled product?",
+    "back": "A WHMIS label includes: 1. The name of the chemical, 2. WHMIS hazard symbols, 3. Risks and precautions, 4. First aid instructions, 5. The supplier's name and address, and 6. A reference to the matching MSDS for more information."
+  },
+  {
+    "id": "whmis_05",
+    "deck": "Science 9 Unit 2 Chapter 1: Atoms, Safety, and Matter",
+    "front": "Describe the Compressed Gas WHMIS symbol and its hazards.",
+    "back": "Visual description: A gas cylinder icon inside a hazard border. Hazard: Contains gas under pressure that may explode if heated or dropped."
+  },
+  {
+    "id": "whmis_06",
+    "deck": "Science 9 Unit 2 Chapter 1: Atoms, Safety, and Matter",
+    "front": "Describe the Flammable and Combustible WHMIS symbol and how flammables differ from combustibles.",
+    "back": "Visual description: A flame icon inside a hazard border. Hazard: May catch fire or explode near a spark or open flame. Flammables burn sooner and at a lower temperature than combustibles."
+  },
+  {
+    "id": "whmis_07",
+    "deck": "Science 9 Unit 2 Chapter 1: Atoms, Safety, and Matter",
+    "front": "Describe the Oxidizing WHMIS symbol and its main hazard.",
+    "back": "Visual description: A flame over a circle (often called 'O' for oxygen) inside a hazard border. Hazard: Increases the risk of fire if it comes in contact with flammable or combustible materials."
+  },
+  {
+    "id": "whmis_08",
+    "deck": "Science 9 Unit 2 Chapter 1: Atoms, Safety, and Matter",
+    "front": "Describe the Reactive / Explosive WHMIS symbol and when explosions can happen.",
+    "back": "Visual description: An exploding bomb or burst icon inside a hazard border. Hazard: Very unstable; may explode or react dangerously from shock, friction, or increased temperature."
+  },
+  {
+    "id": "whmis_09",
+    "deck": "Science 9 Unit 2 Chapter 1: Atoms, Safety, and Matter",
+    "front": "Describe the Corrosive WHMIS symbol and what tissues or materials it affects.",
+    "back": "Visual description: Liquids dripping from a test tube onto a surface or hand and a bar/metal surface inside a hazard border. Hazard: Can cause eye damage, skin corrosion, and metal corrosion."
+  },
+  {
+    "id": "whmis_10",
+    "deck": "Science 9 Unit 2 Chapter 1: Atoms, Safety, and Matter",
+    "front": "Describe the Acute Toxicity WHMIS symbol and what 'acute' means in this context.",
+    "back": "Visual description: A skull and crossbones icon inside a hazard border. Hazard: Toxic or fatal if inhaled, swallowed, or absorbed through the skin. 'Acute' means short-term, meaning effects can happen after only a short exposure time."
+  },
+  {
+    "id": "whmis_11",
+    "deck": "Science 9 Unit 2 Chapter 1: Atoms, Safety, and Matter",
+    "front": "Describe the Health Hazard WHMIS symbol and the types of harm it indicates.",
+    "back": "Visual description: A silhouette of a person's head and torso with a starburst or star shape on the chest inside a hazard border. Hazard: Toxic; can cause serious health problems such as cancer, birth defects, or respiratory (breathing) issues."
+  },
+  {
+    "id": "whmis_12",
+    "deck": "Science 9 Unit 2 Chapter 1: Atoms, Safety, and Matter",
+    "front": "Describe the Exclamation Mark WHMIS symbol and when it is used.",
+    "back": "Visual description: A bold exclamation point inside a hazard border. Hazard: May cause less serious health effects than toxic or health hazard symbols, or may harm the ozone layer."
+  },
+  {
+    "id": "whmis_13",
+    "deck": "Science 9 Unit 2 Chapter 1: Atoms, Safety, and Matter",
+    "front": "Describe the Environmental Hazard WHMIS symbol and what it warns against.",
+    "back": "Visual description: A dead tree and a dead fish next to a hazard border. Hazard: May damage the environment, including killing plant and animal life or harming aquatic environments."
+  },
+  {
+    "id": "whmis_14",
+    "deck": "Science 9 Unit 2 Chapter 1: Atoms, Safety, and Matter",
+    "front": "Describe the Biohazardous WHMIS symbol and its hazard.",
+    "back": "Visual description: A biohazard trefoil symbol (three interlocking crescents around a center circle) inside a hazard border. Hazard: Contains harmful microorganisms that may spread disease."
+  },
+  {
+    "id": "whmis_15",
+    "deck": "Science 9 Unit 2 Chapter 1: Atoms, Safety, and Matter",
+    "front": "Which WHMIS symbol would you expect on an oxygen tank inside an ambulance, and what precautions would you take pouring or transporting a hazardous liquid?",
+    "back": "An oxygen tank would have the Compressed Gas symbol (and potentially Oxidizing if supporting combustion). Visual reminder: a compressed gas cylinder icon. When pouring or transporting hazardous liquids (for example across Labrador), check the label and MSDS first, wear appropriate personal protective equipment, avoid heat, sparks, or shock, keep containers tightly sealed, and follow spill and emergency protocols."
+  },
+  {
+    "id": "chem_01",
+    "deck": "Science 9 Unit 2 Chapter 1: Atoms, Safety, and Matter",
+    "front": "What is chemistry?",
+    "back": "Chemistry is the study of the composition, properties, and reactions of matter."
+  },
+  {
+    "id": "chem_02",
+    "deck": "Science 9 Unit 2 Chapter 1: Atoms, Safety, and Matter",
+    "front": "What is matter, and what is excluded from matter?",
+    "back": "Matter is anything that has mass and takes up space (volume). Everything in the universe is matter except forms of energy, such as heat, light, electricity, radiation, and sound."
+  },
+  {
+    "id": "chem_03",
+    "deck": "Science 9 Unit 2 Chapter 1: Atoms, Safety, and Matter",
+    "front": "How do physical properties differ from chemical properties?",
+    "back": "Physical properties can be observed or measured without changing what the substance is made of. Chemical properties are only observed when one substance interacts or reacts with another, changing its chemical identity."
+  },
+  {
+    "id": "chem_04",
+    "deck": "Science 9 Unit 2 Chapter 1: Atoms, Safety, and Matter",
+    "front": "Define malleability, lustre, conductivity, melting/boiling points, and density.",
+    "back": "Malleability is the ability to bend without breaking (malleable can bend; brittle cannot). Lustre is the ability to reflect light (how shiny something is). Conductivity is the ability to conduct energy, such as heat or electricity. Melting and boiling points are the temperatures at which a substance changes from solid to liquid or liquid to gas. Density is the amount of mass in a given volume."
+  },
+  {
+    "id": "chem_05",
+    "deck": "Science 9 Unit 2 Chapter 1: Atoms, Safety, and Matter",
+    "front": "Define reactivity, combustibility, and toxicity.",
+    "back": "Reactivity is the ability of a substance to react with other substances (for example, baking soda reacts with vinegar but not with water). Combustibility is the ability to burn. Toxicity is the ability to damage organisms or act as a poison."
+  },
+  {
+    "id": "chem_06",
+    "deck": "Science 9 Unit 2 Chapter 1: Atoms, Safety, and Matter",
+    "front": "What are physical properties of iron, and what are chemical properties of iron?",
+    "back": "Physical properties of iron include high malleability, high ductility, good conductivity of heat and electricity, being magnetic at room temperature, and a silver metallic lustre. Chemical properties of iron include reacting with oxygen and moisture to form iron oxides (rust), reacting with dilute acids to release hydrogen gas and form iron salts, forming iron(II) and iron(III) ions, and reacting with halogens to form iron halides."
+  },
+  {
+    "id": "chem_07",
+    "deck": "Science 9 Unit 2 Chapter 1: Atoms, Safety, and Matter",
+    "front": "Classify these as physical (P) or chemical (C) properties: iron is magnetic, copper bends without breaking, temperature, and paper is flammable.",
+    "back": "Iron is magnetic: Physical (P). Copper bends without breaking (malleability): Physical (P). Temperature: Physical (P). Paper is flammable (combustibility): Chemical (C)."
+  },
+  {
+    "id": "chem_08",
+    "deck": "Science 9 Unit 2 Chapter 1: Atoms, Safety, and Matter",
+    "front": "Classify these as physical (P) or chemical (C) properties: apples are red, a substance reacts violently with sodium, length of silver, and mass of gold.",
+    "back": "Apples are red (colour): Physical (P). A substance reacts violently with sodium (reactivity): Chemical (C). Length of silver: Physical (P). Mass of gold: Physical (P)."
+  },
+  {
+    "id": "chem_09",
+    "deck": "Science 9 Unit 2 Chapter 1: Atoms, Safety, and Matter",
+    "front": "Classify these as physical (P) or chemical (C) properties: salt is a solid, a substance reacts with baking soda, blue cheese has a strong smell, and a rough texture.",
+    "back": "Salt is a solid (state): Physical (P). A substance reacts with baking soda (reactivity): Chemical (C). Blue cheese has a strong smell (odour): Physical (P). Rough texture: Physical (P)."
+  },
+  {
+    "id": "chem_10",
+    "deck": "Science 9 Unit 2 Chapter 1: Atoms, Safety, and Matter",
+    "front": "Classify these as physical (P) or chemical (C) properties: fireworks explode, a substance is very dense, reacting with acid to form hydrogen, and candy tastes sour.",
+    "back": "Fireworks explode (reactivity/explosiveness): Chemical (C). Very dense (density): Physical (P). Reacting with acid to form hydrogen (reactivity): Chemical (C). Candy tastes sour (taste): Physical (P)."
+  },
+  {
+    "id": "chem_11",
+    "deck": "Science 9 Unit 2 Chapter 1: Atoms, Safety, and Matter",
+    "front": "Classify these as physical (P) or chemical (C) properties: melting at 5 degrees, over 600 mg of caffeine harming a person, chocolate being lethal to dogs, and water boiling at 100 degrees.",
+    "back": "Melting at 5 degrees (melting point): Physical (P). Over 600 mg of caffeine harming a person (toxicity): Chemical (C). Chocolate being lethal to dogs (toxicity): Chemical (C). Water boiling at 100 degrees (boiling point): Physical (P)."
+  },
+  {
+    "id": "tl_01",
+    "deck": "Science 9 Unit 2 Chapter 1: Atoms, Safety, and Matter",
+    "front": "In science, what is the difference between a scientific law and a scientific theory?",
+    "back": "A scientific law describes what happens—observations repeatedly supported by evidence and often predicting outcomes. A scientific theory explains how or why something happens based on repeated observations and evidence."
+  },
+  {
+    "id": "tl_02",
+    "deck": "Science 9 Unit 2 Chapter 1: Atoms, Safety, and Matter",
+    "front": "Is a scientific law more legitimate than a theory, and can a theory become a law?",
+    "back": "No. A law is not more legitimate than a theory, and a theory cannot become a law because they serve different roles in science: laws describe what happens, while theories explain why it happens."
+  },
+  {
+    "id": "tl_03",
+    "deck": "Science 9 Unit 2 Chapter 1: Atoms, Safety, and Matter",
+    "front": "Are these statements better described as a Law or a Theory: matter cannot be created or destroyed; the Big Bang; Hubble's expansion rate; Kepler's elliptical orbits; and gravitational force between masses?",
+    "back": "Matter cannot be created or destroyed: Law (conservation of matter). The Earth/universe created by the Big Bang: Theory (Big Bang Theory). Hubble's expansion rate: Law (Hubble's law). Kepler's elliptical orbits: Law (Kepler's laws). Gravitational force between any two objects with mass: Law (universal gravitation)."
+  },
+  {
+    "id": "tl_04",
+    "deck": "Science 9 Unit 2 Chapter 1: Atoms, Safety, and Matter",
+    "front": "Are these statements better described as a Law or a Theory: global average temperature rising due to human activities; species evolving over time; natural selection explaining evolution; and explaining element behaviour by atomic makeup?",
+    "back": "Rising average temperature due to human activities: Theory (explains the measured rise). Species evolving over time: Theory (theory of evolution). Darwin explaining evolution by natural selection: Theory (theory of natural selection). Explaining element behaviour from atomic makeup: Theory (atomic theory)."
+  },
+  {
     "id": "atom_01",
-    "deck": "Unit 1: Atoms, Elements, and Compounds",
-    "front": "What is matter, and what are its two defining physical properties?",
-    "back": "Matter is anything that has mass (the amount of material in an object, often measured in grams) and volume (the amount of space it occupies, often measured in litres)."
+    "deck": "Science 9 Unit 2 Chapter 1: Atoms, Safety, and Matter",
+    "front": "What is atomic theory?",
+    "back": "Atomic theory includes the various scientific descriptions of matter and how it behaves."
   },
   {
     "id": "atom_02",
-    "deck": "Unit 1: Atoms, Elements, and Compounds",
-    "front": "What is the difference between a physical property and a chemical property?",
-    "back": "A physical property can be observed or measured by examining a substance on its own (such as colour, state, or density), whereas a chemical property can only be detected by observing how a substance reacts with other substances (such as reactivity or combustibility)."
+    "deck": "Science 9 Unit 2 Chapter 1: Atoms, Safety, and Matter",
+    "front": "What was Democritus's contribution to atomic theory, and how is it shown visually?",
+    "back": "Democritus (around 460–370 BC) was the first to suggest that the smallest piece you could divide something into is an 'atom.' Visual description: An undivided particle or sphere representing the smallest indivisible unit of matter."
   },
   {
     "id": "atom_03",
-    "deck": "Unit 1: Atoms, Elements, and Compounds",
-    "front": "How do qualitative physical properties differ from quantitative physical properties?",
-    "back": "Qualitative properties are described with words and senses without numbers (like state, colour, texture, or lustre), while quantitative properties are measured numerically (like density, melting point, boiling point, conductivity, solubility, and viscosity)."
+    "deck": "Science 9 Unit 2 Chapter 1: Atoms, Safety, and Matter",
+    "front": "What was John Dalton's 'billiard ball model' and what are the four points of Dalton's atomic theory?",
+    "back": "Dalton (1766–1844; around 1803) proposed the 'billiard ball model,' viewing atoms as solid, indivisible spheres that are the same throughout. Visual description: A solid, uniform sphere like a billiard ball. His four points: 1. All matter is made of atoms, 2. Atoms cannot be created or destroyed, 3. Atoms of the same element are identical, and 4. Compounds form when atoms of different elements link together."
   },
   {
     "id": "atom_04",
-    "deck": "Unit 1: Atoms, Elements, and Compounds",
-    "front": "What is the difference between malleability and ductility?",
-    "back": "Malleability is the ability of a material to be hammered, bent, or beaten into thin sheets (like aluminum foil), whereas ductility is the ability to be pulled or stretched into thin wires (like copper electrical wire)."
+    "deck": "Science 9 Unit 2 Chapter 1: Atoms, Safety, and Matter",
+    "front": "Describe J.J. Thomson's model (1897) and how it is visualized.",
+    "back": "Thomson (1856–1940) proposed the 'raisin bun,' 'chocolate chip cookie,' or 'plum pudding' model, where negatively charged electrons are scattered throughout a positively charged area or sphere. Visual description: A round positive sphere or bun with smaller negative particles spread evenly throughout like raisins or chocolate chips."
   },
   {
     "id": "atom_05",
-    "deck": "Unit 1: Atoms, Elements, and Compounds",
-    "front": "What is density, and what does it tell you about a material?",
-    "back": "Density is the ratio of a material's mass to its volume. A higher-density material feels heavier for the same size because more mass is packed into that volume."
+    "deck": "Science 9 Unit 2 Chapter 1: Atoms, Safety, and Matter",
+    "front": "What did Ernest Rutherford (1912) propose in his 'nuclear model', and how is it pictured?",
+    "back": "Rutherford (1871–1937) proposed the 'nuclear model' after experiments such as the gold leaf experiment: an atom is mostly empty space with a very small, dense, heavy positive nucleus at the center and electrons circling around it. Visual description: A tiny central nucleus surrounded by mostly empty space with electrons orbiting around the outside."
   },
   {
     "id": "atom_06",
-    "deck": "Unit 1: Atoms, Elements, and Compounds",
-    "front": "What are three key chemical properties used to describe matter?",
-    "back": "Reactivity (how readily a substance combines chemically with water, acid, or other substances), combustibility (how readily it burns in air or oxygen), and toxicity (the degree to which it reacts in the body to produce harmful substances)."
+    "deck": "Science 9 Unit 2 Chapter 1: Atoms, Safety, and Matter",
+    "front": "How did Niels Bohr's 'planetary model' (1912) differ from Rutherford's model, and what is its visual picture?",
+    "back": "Bohr (1885–1962) refined Rutherford's model into the 'planetary model' by placing electrons in specific orbits at different energy levels around the nucleus. Visual description: A central nucleus surrounded by concentric circular rings (like planets orbiting the sun) with electrons positioned on distinct paths. This is the model used for this course."
   },
   {
     "id": "atom_07",
-    "deck": "Unit 1: Atoms, Elements, and Compounds",
-    "front": "How does a physical change differ from a chemical change?",
-    "back": "In a physical change (such as melting ice, crushing chalk, or dissolving sugar), no new substances are formed and the substance keeps its identity. In a chemical change (such as rusting, combustion, or cooking food), old bonds break and new bonds form to produce new substances with new properties."
+    "deck": "Science 9 Unit 2 Chapter 1: Atoms, Safety, and Matter",
+    "front": "What is the modern 'electron cloud model' (2000s) and how does it picture electrons?",
+    "back": "Modern atomic theory states that electrons move so fast they are never in one fixed spot, leading to the 'electron cloud model.' Visual description: A central nucleus surrounded by a fuzzy, shaded cloud of probability showing where fast-moving electrons are likely to be rather than fixed circular tracks."
   },
   {
     "id": "atom_08",
-    "deck": "Unit 1: Atoms, Elements, and Compounds",
-    "front": "What is the purpose of WHMIS and hazard symbols in the science lab?",
-    "back": "WHMIS (Workplace Hazardous Materials Information System) and hazard symbols provide clear safety warnings so everyone handling hazardous substances knows the specific risks—such as whether a chemical is flammable, corrosive, poisonous, or dangerously reactive."
+    "deck": "Science 9 Unit 2 Chapter 1: Atoms, Safety, and Matter",
+    "front": "What is an atom, and what are its three subatomic particles?",
+    "back": "An atom is the smallest particle of an element that retains the properties of that element. It is made up of subatomic particles called protons, neutrons, and electrons."
   },
   {
     "id": "atom_09",
-    "deck": "Unit 1: Atoms, Elements, and Compounds",
-    "front": "What is an atom?",
-    "back": "An atom is the smallest particle of an element that still retains the properties of that element."
+    "deck": "Science 9 Unit 2 Chapter 1: Atoms, Safety, and Matter",
+    "front": "Compare protons, neutrons, and electrons by symbol, charge, mass, and location.",
+    "back": "Proton: symbol p+, positive (+) charge, mass of 1 atomic mass unit (amu) / has mass, located inside the nucleus. Neutron: symbol n, neutral (0) charge, mass of 1 amu / has mass, located inside the nucleus. Electron: symbol e-, negative (-) charge, mass of 0 amu / effectively no mass, located outside the nucleus in orbits or energy levels."
   },
   {
     "id": "atom_10",
-    "deck": "Unit 1: Atoms, Elements, and Compounds",
-    "front": "How did John Dalton's billiard ball model describe atoms?",
-    "back": "Dalton proposed that all matter is made of tiny, indivisible spheres (like solid billiard balls). All atoms of the same element are identical to one another, while atoms of different elements differ and can combine to form compounds."
+    "deck": "Science 9 Unit 2 Chapter 1: Atoms, Safety, and Matter",
+    "front": "Which part of an atom holds almost all its mass, and what is the overall charge of a neutral atom?",
+    "back": "The nucleus—containing protons and neutrons—holds almost all of an atom's mass. A neutral atom has an overall charge of zero (neutral) because the number of positive protons equals the number of negative electrons."
   },
   {
     "id": "atom_11",
-    "deck": "Unit 1: Atoms, Elements, and Compounds",
-    "front": "What did J. J. Thomson discover, and what was his raisin bun model?",
-    "back": "Thomson discovered negatively charged particles called electrons, proving atoms are made of smaller subatomic particles. He pictured the atom as a positively charged sphere (the bun) with negatively charged electrons embedded throughout it (like raisins)."
+    "deck": "Science 9 Unit 2 Chapter 1: Atoms, Safety, and Matter",
+    "front": "Can scientists directly see atoms, and how do they determine atomic structure?",
+    "back": "Scientists cannot see atoms the way they see everyday objects with the naked eye, though they determine atomic structure indirectly through experiments, measurements, models, and simulations (such as Rutherford's gold leaf experiment and atomic models)."
   },
   {
     "id": "atom_12",
-    "deck": "Unit 1: Atoms, Elements, and Compounds",
-    "front": "What did Ernest Rutherford discover in his gold foil experiment, and what analogy illustrates the atom's scale?",
-    "back": "Most alpha particles passed straight through the thin gold foil, while a few bounced back. Rutherford concluded that an atom is mostly empty space with a tiny, dense, positively charged centre called the nucleus—like a single baseball on a pitcher's mound compared to the size of the entire stadium."
-  },
-  {
-    "id": "atom_13",
-    "deck": "Unit 1: Atoms, Elements, and Compounds",
-    "front": "What did Niels Bohr add to our understanding of electrons in the atom?",
-    "back": "By studying light released by glowing gases like hydrogen, Bohr concluded that electrons do not orbit randomly; they occupy specific energy levels, or electron shells, surrounding the nucleus."
-  },
-  {
-    "id": "atom_14",
-    "deck": "Unit 1: Atoms, Elements, and Compounds",
-    "front": "What are the three subatomic particles, their electric charges, and where are they located?",
-    "back": "Protons (charge +1) and neutrons (charge 0, neutral) are located together in the dense central nucleus. Electrons (charge -1) occupy the surrounding energy levels and account for most of the atom's volume."
-  },
-  {
-    "id": "atom_15",
-    "deck": "Unit 1: Atoms, Elements, and Compounds",
-    "front": "How do the relative masses of protons, neutrons, and electrons compare?",
-    "back": "Protons (relative mass 1836) and neutrons (relative mass 1837) are nearly equal in mass and make up almost all of an atom's mass, while an electron (relative mass 1) is the least massive particle."
-  },
-  {
-    "id": "atom_16",
-    "deck": "Unit 1: Atoms, Elements, and Compounds",
-    "front": "What is the difference between atomic number and mass number, and how do you find the number of neutrons?",
-    "back": "Atomic number is the number of protons in an atom (which equals the number of electrons in a neutral atom). Mass number is the total number of protons and neutrons. You find neutrons by subtracting: number of neutrons = mass number - atomic number."
-  },
-  {
-    "id": "atom_17",
-    "deck": "Unit 1: Atoms, Elements, and Compounds",
-    "front": "What is an element, and how are chemical symbols written?",
-    "back": "An element is a pure substance made of only one kind of atom that cannot be broken down into simpler substances. Its international chemical symbol has one or two letters: the first letter is always capitalized, and any second letter is lowercase (for example, O for oxygen, Na for sodium)."
-  },
-  {
-    "id": "atom_18",
-    "deck": "Unit 1: Atoms, Elements, and Compounds",
-    "front": "How is the modern periodic table organized into periods and groups (families)?",
-    "back": "Elements are listed in order of increasing atomic number. Horizontal rows are called periods, and vertical columns are called groups or chemical families, which contain elements with similar physical and chemical properties."
-  },
-  {
-    "id": "atom_19",
-    "deck": "Unit 1: Atoms, Elements, and Compounds",
-    "front": "Where are metals, non-metals, and metalloids located on the periodic table, and how do their properties differ?",
-    "back": "Metals are on the left and centre (shiny, malleable, ductile, good conductors of heat and electricity). Non-metals are on the right plus hydrogen (dull, brittle solids or gases, poor conductors). Metalloids form a diagonal line near the right side and share properties of both."
-  },
-  {
-    "id": "atom_20",
-    "deck": "Unit 1: Atoms, Elements, and Compounds",
-    "front": "What are the key properties of the Alkali Metals (Group 1, excluding hydrogen)?",
-    "back": "Alkali metals (such as lithium, sodium, and potassium) are soft enough to cut with a knife, have low melting points, and are highly reactive with air and water because each atom has 1 valence electron in its outermost shell."
-  },
-  {
-    "id": "atom_21",
-    "deck": "Unit 1: Atoms, Elements, and Compounds",
-    "front": "What are the key properties of the Alkaline Earth Metals (Group 2)?",
-    "back": "Alkaline earth metals (such as beryllium, magnesium, and calcium) are reactive metals—though less reactive than alkali metals—and each atom has 2 valence electrons in its outermost shell."
-  },
-  {
-    "id": "atom_22",
-    "deck": "Unit 1: Atoms, Elements, and Compounds",
-    "front": "What are the key properties of the Halogens (Group 17)?",
-    "back": "Halogens (fluorine, chlorine, bromine, iodine, astatine) are highly reactive non-metals with 7 valence electrons. It is the only chemical family with all three states at room temperature: fluorine and chlorine are gases, bromine is a liquid, and iodine is a solid."
-  },
-  {
-    "id": "atom_23",
-    "deck": "Unit 1: Atoms, Elements, and Compounds",
-    "front": "Why are Noble Gases (Group 18) chemically stable and unreactive?",
-    "back": "Noble gases (helium, neon, argon, krypton, xenon, radon) have completely filled outermost valence electron shells—2 electrons for helium and 8 for the others—so they do not need to gain, lose, or share electrons."
-  },
-  {
-    "id": "atom_24",
-    "deck": "Unit 1: Atoms, Elements, and Compounds",
-    "front": "In a Bohr-Rutherford diagram, how many electrons can each of the first four electron shells hold?",
-    "back": "The first shell holds up to 2 electrons, the second shell holds up to 8 electrons, the third shell holds up to 8 electrons, and the fourth shell holds up to 18 electrons."
-  },
-  {
-    "id": "atom_25",
-    "deck": "Unit 1: Atoms, Elements, and Compounds",
-    "front": "Why does hydrogen have a unique position on the periodic table?",
-    "back": "Although hydrogen is a non-metal gas, it has 1 valence electron like the alkali metals (and needs 1 electron to fill its shell like the halogens), so it can react like a metal in some situations and like a non-metal in others."
-  },
-  {
-    "id": "atom_26",
-    "deck": "Unit 1: Atoms, Elements, and Compounds",
-    "front": "How do ionic compounds form, and what is a good physical analogy for their structure?",
-    "back": "Ionic compounds form when a metal atom transfers one or more electrons to a non-metal atom, creating positive and negative ions that attract each other. They form a solid crystal lattice—like alternating striped and solid-coloured billiard balls where opposites attract and likes repel."
-  },
-  {
-    "id": "atom_27",
-    "deck": "Unit 1: Atoms, Elements, and Compounds",
-    "front": "What are the typical properties of ionic compounds?",
-    "back": "Ionic compounds are solids at room temperature with high melting and boiling points. They do not conduct electricity as solids, but they do conduct electricity when melted or dissolved in water because their ions are free to move."
-  },
-  {
-    "id": "atom_28",
-    "deck": "Unit 1: Atoms, Elements, and Compounds",
-    "front": "How do covalent (molecular) compounds form, and what are their typical properties?",
-    "back": "Covalent compounds form between non-metal atoms that share pairs of electrons to create separate neutral molecules. They can be solids, liquids, or gases at room temperature and do not conduct electricity."
-  },
-  {
-    "id": "atom_29",
-    "deck": "Unit 1: Atoms, Elements, and Compounds",
-    "front": "What does a chemical formula tell you about a compound?",
-    "back": "A chemical formula uses element symbols and subscripts to show which elements are present and the exact ratio of atoms or ions in the compound (for example, H2O has 2 hydrogen atoms and 1 oxygen atom; CaCl2 has 1 calcium ion and 2 chloride ions)."
-  },
-  {
-    "id": "atom_30",
-    "deck": "Unit 1: Atoms, Elements, and Compounds",
-    "front": "What are the IUPAC rules for naming a simple binary ionic compound?",
-    "back": "Name the positive metal ion first without changing its name, then name the negative non-metal ion second by changing its ending to the suffix '-ide' (for example, NaCl is sodium chloride, and K2S is potassium sulphide)."
-  },
-  {
-    "id": "atom_31",
-    "deck": "Unit 1: Atoms, Elements, and Compounds",
-    "front": "What are the IUPAC rules for naming a simple covalent (molecular) compound?",
-    "back": "Name the first non-metal, name the second non-metal ending in '-ide', and add Greek prefixes (mono-, di-, tri-, tetra-, penta-, etc.) to show the number of each atom—omitting 'mono-' on the first atom (for example, CO2 is carbon dioxide, and SO3 is sulfur trioxide)."
-  },
-  {
-    "id": "atom_32",
-    "deck": "Unit 1: Atoms, Elements, and Compounds",
-    "front": "In a chemical reaction, what is the difference between reactants and products?",
-    "back": "Reactants are the starting materials that enter a chemical reaction, and products are the new substances produced by the chemical reaction."
+    "deck": "Science 9 Unit 2 Chapter 1: Atoms, Safety, and Matter",
+    "front": "For an atom drawn with 8 protons, 8 neutrons, and 7 electrons, what is its mass, its charge, and what element is it?",
+    "back": "Visual description: A nucleus containing 8 protons and 8 neutrons, with 7 electrons in shells/orbits around it. Mass: 16 atomic mass units (8 protons + 8 neutrons). Charge: positive (+1), because there are 8 positive protons and 7 negative electrons. Element: oxygen (8 protons is atomic number 8)."
   }
 ]

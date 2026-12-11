@@ -142,7 +142,7 @@
 
     <!-- Start / Setup Screen -->
     <section class="panel" id="setupScreen" aria-labelledby="setupHeading">
-      <h2 class="section-heading" id="setupHeading">Today's Session</h2>
+      <h2 class="section-heading" id="setupHeading">Cram Session</h2>
       <p class="summary" id="dueSummary"></p>
       <div class="actions" id="setupActions"></div>
     </section>
@@ -157,19 +157,15 @@
   </main>
 
   <script>
-    // 1. Supabase Project URL and publishable/anon key (shared across student deployments)
+    // 1. Supabase Project URL and publishable/anon key
     const SUPABASE_URL = "https://lwvgvxnmowpqqeeknfsp.supabase.co";
     const SUPABASE_ANON_KEY = "sb_publishable_jeH4XhbKRUZlvrW2QMlxLw_IRN47VlM";
 
-    // IMPORTANT: Keep STUDENT_KEY unique per student (non-identifying code) so each
-    // student's Supabase rows and localStorage keys never collide with another student's.
-    const STUDENT_KEY = "student_science_aw";
+    // Keep STUDENT_KEY unique per student (non-identifying code) so each student's
+    // progress and localStorage keys remain isolated.
+    const STUDENT_KEY = "student_aw";
     const LOCAL_CACHE_KEY = `vo_flashcards_cache_${STUDENT_KEY}`;
-    const DAILY_NEW_KEY = `vo_flashcards_daily_new_${STUDENT_KEY}`;
 
-    // Base daily new-card cap (reps === 0), expandable by 3 cards at a time when reached
-    const BASE_NEW_CARDS_PER_DAY = 15;
-    const EXTRA_CARDS_STEP = 3;
     const DAY_MS = 24 * 60 * 60 * 1000;
 
     const FALLBACK_CARDS = [
@@ -225,6 +221,8 @@
     let screenMode = "setup";
     let progressMap = {};
     let activeCard = null;
+    let lastRatedCardId = null;
+    let sessionCardsRemaining = 0;
     let sessionSyncNote = "Progress synced.";
 
     function focusElement(el) {
@@ -235,81 +233,6 @@
 
     function formatCardsLeft(count) {
       return count === 1 ? "1 card left" : `${count} cards left`;
-    }
-
-    function getTodayStamp(date = new Date()) {
-      const year = date.getFullYear();
-      const month = date.getMonth() + 1;
-      const day = date.getDate();
-      return `${year}-${month}-${day}`;
-    }
-
-    function loadDailyNewTracker() {
-      const today = getTodayStamp();
-      try {
-        const raw = localStorage.getItem(DAILY_NEW_KEY);
-        if (!raw) {
-          return { date: today, count: 0, limit: BASE_NEW_CARDS_PER_DAY };
-        }
-        const parsed = JSON.parse(raw);
-        if (parsed && parsed.date === today) {
-          return {
-            date: today,
-            count: Math.max(0, Number(parsed.count) || 0),
-            limit: Math.max(BASE_NEW_CARDS_PER_DAY, Number(parsed.limit) || BASE_NEW_CARDS_PER_DAY)
-          };
-        }
-      } catch (err) {
-        console.error("Daily new tracker load error:", err);
-      }
-      return { date: today, count: 0, limit: BASE_NEW_CARDS_PER_DAY };
-    }
-
-    function saveDailyNewTracker(tracker) {
-      const payload = {
-        date: getTodayStamp(),
-        count: Math.max(0, Number(tracker.count) || 0),
-        limit: Math.max(BASE_NEW_CARDS_PER_DAY, Number(tracker.limit) || BASE_NEW_CARDS_PER_DAY)
-      };
-      try {
-        localStorage.setItem(DAILY_NEW_KEY, JSON.stringify(payload));
-      } catch (err) {
-        console.error("Daily new tracker save error:", err);
-      }
-    }
-
-    function getDailyNewLimit() {
-      return loadDailyNewTracker().limit;
-    }
-
-    function getRemainingNewCardsToday() {
-      const tracker = loadDailyNewTracker();
-      return Math.max(0, tracker.limit - tracker.count);
-    }
-
-    function recordNewCardIntroduced(cardState) {
-      if ((cardState.reps ?? 0) === 0) {
-        const tracker = loadDailyNewTracker();
-        saveDailyNewTracker({
-          ...tracker,
-          count: tracker.count + 1
-        });
-      }
-    }
-
-    function addExtraNewCardsForToday(extraCount = EXTRA_CARDS_STEP) {
-      const tracker = loadDailyNewTracker();
-      saveDailyNewTracker({
-        ...tracker,
-        limit: tracker.limit + extraCount
-      });
-    }
-
-    function hasUnstartedCards(now = Date.now()) {
-      return CARDS.some((card) => {
-        const state = progressMap[card.id] || defaultState(card.id);
-        return (state.reps ?? 0) === 0 && (state.due_at ?? 0) <= now;
-      });
     }
 
     function defaultState(cardId) {
@@ -469,71 +392,84 @@
       return `${days} days`;
     }
 
-    function getAvailableDueCards(now = Date.now()) {
-      const remainingNew = getRemainingNewCardsToday();
-      const dueReviewCards = [];
-      const dueNewCards = [];
+    // Lower tier = higher struggle priority:
+    // 0: Missed / lapsed card (reps === 0 with prior struggle, i.e., ease < 2.5 or interval_days === 0 after struggle)
+    // 1: Struggled / lower-ease card (ease < 2.5)
+    // 2: Unseen new card (reps === 0, default ease >= 2.5)
+    // 3: Stronger card (ease >= 2.5 and reps > 0)
+    function getStruggleSortKey(card, index) {
+      const state = progressMap[card.id] || defaultState(card.id);
+      const reps = Number(state.reps ?? 0);
+      const ease = Number(state.ease ?? 2.5);
+      const intervalDays = Number(state.interval_days ?? 0);
 
-      for (const card of CARDS) {
-        const state = progressMap[card.id] || defaultState(card.id);
-        if ((state.due_at ?? 0) > now) continue;
-
-        if ((state.reps ?? 0) === 0) {
-          if (dueNewCards.length < remainingNew) {
-            dueNewCards.push(card);
-          }
-        } else {
-          dueReviewCards.push({ card, dueAt: state.due_at ?? 0 });
-        }
+      if (reps === 0 && ease < 2.5) {
+        return { tier: 0, ease, intervalDays, index };
       }
+      if (ease < 2.5) {
+        return { tier: 1, ease, intervalDays, index };
+      }
+      if (reps === 0) {
+        return { tier: 2, ease, intervalDays, index };
+      }
+      return { tier: 3, ease, intervalDays, index };
+    }
 
-      dueReviewCards.sort((a, b) => a.dueAt - b.dueAt);
+    function compareStruggle(a, b) {
+      if (a.tier !== b.tier) return a.tier - b.tier;
+      if (a.ease !== b.ease) return a.ease - b.ease;
+      if (a.intervalDays !== b.intervalDays) return a.intervalDays - b.intervalDays;
+      return a.index - b.index;
+    }
 
-      return [...dueReviewCards.map((x) => x.card), ...dueNewCards];
+    function getCramOrderedCards() {
+      const ranked = CARDS.map((card, index) => ({
+        card,
+        key: getStruggleSortKey(card, index)
+      }));
+
+      ranked.sort((a, b) => compareStruggle(a.key, b.key));
+      return ranked.map((item) => item.card);
+    }
+
+    function pickNextCramCard(orderedCards) {
+      if (orderedCards.length === 0) return null;
+      if (orderedCards.length === 1 || !lastRatedCardId) {
+        return orderedCards[0];
+      }
+      const withoutImmediateRepeat = orderedCards.find((card) => card.id !== lastRatedCardId);
+      return withoutImmediateRepeat || orderedCards[0];
     }
 
     function render(focusTarget = null) {
       const now = Date.now();
-      const availableDueCards = getAvailableDueCards(now);
-      const remainingNew = getRemainingNewCardsToday();
-      const dailyLimit = getDailyNewLimit();
+      const orderedCards = getCramOrderedCards();
 
       if (screenMode === "setup") {
         appHeaderEl.classList.remove("hidden");
         setupScreenEl.classList.remove("hidden");
         reviewScreenEl.classList.add("hidden");
         setupActionsEl.innerHTML = "";
+        lastRatedCardId = null;
 
         dueSummaryEl.textContent =
-          `${formatCardsLeft(availableDueCards.length)} due now. ` +
-          `${remainingNew} of ${dailyLimit} new cards left today.`;
+          `${formatCardsLeft(orderedCards.length)} in cram deck (no daily new-card limit, prioritized by struggle).`;
 
-        if (availableDueCards.length > 0) {
+        if (orderedCards.length > 0) {
           const startBtn = document.createElement("button");
           startBtn.type = "button";
           startBtn.className = "btn-primary";
           startBtn.textContent = "Start Cards";
           startBtn.setAttribute(
             "aria-label",
-            `Start Cards, ${formatCardsLeft(availableDueCards.length)} due`
+            `Start Cards, ${formatCardsLeft(orderedCards.length)} in cram deck`
           );
           startBtn.addEventListener("click", () => {
+            sessionCardsRemaining = orderedCards.length;
             screenMode = "question";
             render(reviewTextEl);
           });
           setupActionsEl.appendChild(startBtn);
-        } else if (remainingNew === 0 && hasUnstartedCards(now)) {
-          const extraBtn = document.createElement("button");
-          extraBtn.type = "button";
-          extraBtn.className = "btn-primary";
-          extraBtn.textContent = "Try 3 More New Cards";
-          extraBtn.setAttribute("aria-label", "Try 3 More New Cards for today");
-          extraBtn.addEventListener("click", () => {
-            addExtraNewCardsForToday(EXTRA_CARDS_STEP);
-            screenMode = "question";
-            render(reviewTextEl);
-          });
-          setupActionsEl.appendChild(extraBtn);
         }
 
         if (focusTarget) {
@@ -547,35 +483,26 @@
       reviewScreenEl.classList.remove("hidden");
       reviewActionsEl.innerHTML = "";
 
-      if (availableDueCards.length === 0) {
+      if (sessionCardsRemaining <= 0 || orderedCards.length === 0) {
         screenMode = "done";
         activeCard = null;
         progressTextEl.textContent = "0 cards left";
+        reviewHeadingEl.textContent = "Goal Reached";
+        reviewTextEl.textContent =
+          `You reached your new card goal for today! ${sessionSyncNote}`;
 
-        const canAddMoreNew = remainingNew === 0 && hasUnstartedCards(now);
-
-        if (canAddMoreNew) {
-          reviewHeadingEl.textContent = "Goal Reached";
-          reviewTextEl.textContent =
-            `You reached your new card goal for today! ${sessionSyncNote}`;
-
-          const extraBtn = document.createElement("button");
-          extraBtn.type = "button";
-          extraBtn.className = "btn-primary";
-          extraBtn.textContent = "Try 3 More New Cards";
-          extraBtn.setAttribute("aria-label", "Try 3 More New Cards for today");
-          extraBtn.addEventListener("click", () => {
-            addExtraNewCardsForToday(EXTRA_CARDS_STEP);
-            screenMode = "question";
-            render(reviewTextEl);
-          });
-
-          reviewActionsEl.appendChild(extraBtn);
-        } else {
-          reviewHeadingEl.textContent = "Session Complete";
-          reviewTextEl.textContent =
-            `No cards due right now. ${sessionSyncNote}`;
-        }
+        const restartBtn = document.createElement("button");
+        restartBtn.type = "button";
+        restartBtn.className = "btn-primary";
+        restartBtn.textContent = "Study Deck Again";
+        restartBtn.setAttribute("aria-label", "Study Deck Again in cram mode");
+        restartBtn.addEventListener("click", () => {
+          lastRatedCardId = null;
+          sessionCardsRemaining = getCramOrderedCards().length;
+          screenMode = "question";
+          render(reviewTextEl);
+        });
+        reviewActionsEl.appendChild(restartBtn);
 
         if (focusTarget) {
           focusElement(focusTarget);
@@ -583,11 +510,10 @@
         return;
       }
 
-      activeCard = availableDueCards[0];
-      const remainingCount = availableDueCards.length;
+      activeCard = pickNextCramCard(orderedCards);
 
       if (screenMode === "answer") {
-        progressTextEl.textContent = formatCardsLeft(remainingCount);
+        progressTextEl.textContent = formatCardsLeft(sessionCardsRemaining);
         reviewHeadingEl.textContent = "Answer";
         reviewTextEl.textContent = activeCard.back;
 
@@ -609,9 +535,10 @@
           btn.innerHTML = `${opt.label}<span class="interval-hint">${opt.preview}</span>`;
           btn.setAttribute("aria-label", `${opt.label}, review again in ${opt.preview}`);
           btn.addEventListener("click", async () => {
-            recordNewCardIntroduced(currentState);
             const updated = computeNextState(currentState, opt.q, Date.now());
             await persistCardState(updated);
+            lastRatedCardId = activeCard.id;
+            sessionCardsRemaining = Math.max(0, sessionCardsRemaining - 1);
             screenMode = "question";
             render(reviewTextEl);
           });
@@ -628,7 +555,7 @@
 
       // Default active review state: question only
       screenMode = "question";
-      progressTextEl.textContent = formatCardsLeft(remainingCount);
+      progressTextEl.textContent = formatCardsLeft(sessionCardsRemaining);
       reviewHeadingEl.textContent = "Question";
       reviewTextEl.textContent = activeCard.front;
 
